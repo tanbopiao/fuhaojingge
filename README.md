@@ -26,3 +26,18 @@ tests/test_core.py
 ```
 python -c "from fuhaojingge.core import Lattice, isomorphic"
 ```
+
+---
+
+<!-- daotong-oss -->
+## Open Source · 开源信息
+
+**English**: 符号晶格 (fuhaojingge) — part of the ZONGYUAN Daotong operator suite. 语义同构公理体系：符号入格成结点，骨架一致即语义相通。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
+
+- **License / 许可证**: MIT
+- **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
+- **算子 / Operators**: `fuhaojingge.lattice.v1`, `fuhaojingge.isomorphic.v1`
+- **MCP 工具 / Tools**: `add_relation`, `structure`
+- **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、fuhaojingge、符号晶格
+- **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
+- **仓库 / Repos**: https://cnb.cool/zongyuanroot/fuhaojingge

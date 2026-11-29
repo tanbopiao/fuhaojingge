@@ -1,0 +1,37 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "fuhaojingge",
+  "title": "符号晶格",
+  "motto": "符号成格，语义同构",
+  "ontology": "语义同构公理体系：符号入格成结点，骨架一致即语义相通。",
+  "operators": [
+    "fuhaojingge.lattice.v1",
+    "fuhaojingge.isomorphic.v1"
+  ],
+  "mcp_tools": [
+    "add_relation",
+    "structure"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://cnb.cool/zongyuanroot/fuhaojingge"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "fuhaojingge",
+    "符号晶格"
+  ]
+}
