@@ -29,3 +29,18 @@ class Lattice:
 def isomorphic(a: Lattice, b: Lattice) -> bool:
     """同构判定（骨架级）：两格抽象结构完全一致即同构。"""
     return a.structure() == b.structure() and len(a.nodes) == len(b.nodes)
+
+_lattice = Lattice()
+
+def add_relation(src: str, rel: str, dst: str):
+    _lattice.relate(src, rel, dst)
+    return {"nodes": len(_lattice.nodes), "edges": len(_lattice.edges)}
+
+def structure():
+    return {"structure": sorted(_lattice.structure())}
+
+DISPATCH = {"add_relation": add_relation, "structure": structure}
+TOOLS_META = {
+  "add_relation": {"desc": "符号晶格：添加关系（符号成格）", "schema": {"type": "object", "properties": {"src": {"type": "string"}, "rel": {"type": "string"}, "dst": {"type": "string"}}, "required": ["src", "rel", "dst"]}},
+  "structure": {"desc": "查看晶格抽象结构", "schema": {"type": "object", "properties": {}}},
+}
