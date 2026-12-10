@@ -34,7 +34,9 @@ python -c "from fuhaojingge.core import Lattice, isomorphic"
 
 **English**: 符号晶格 (fuhaojingge) — part of the ZONGYUAN Daotong operator suite. 语义同构公理体系：符号入格成结点，骨架一致即语义相通。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `fuhaojingge.lattice.v1`, `fuhaojingge.isomorphic.v1`
 - **MCP 工具 / Tools**: `add_relation`, `structure`
